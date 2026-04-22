@@ -1,0 +1,248 @@
+*{  
+      margin: 0;
+      padding: 0;
+      font-family: "Roboto", sans-serif;
+}
+.navContainer{
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    justify-content: space-between;  
+    padding-right: 2.5rem;  
+}
+.logoText{
+    font-size: 1.2rem;
+    display: flex;
+    gap: 0.4rem;
+}
+
+.logoText h1{
+     color: rgb(74, 0, 0);
+}
+
+.aroundText{
+    color: rgb(191, 48, 48);
+}
+
+.menuList{
+    display: flex;
+    font-size: 1.2rem;
+    color: #8f4949;
+    gap: 3rem;
+}
+
+.menuList li{
+    list-style-type: none;
+}
+.banner img{
+    border-radius: 70px;
+    height: 350px;
+    width: 94%;
+    position: absolute;
+    margin-left: 44px;
+    margin-top: 25px;
+    z-index: 1; 
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.full{
+    position: relative;
+    padding-bottom: 480px;
+}
+
+
+
+.topic{
+    position: absolute;   
+    top: 140px;          
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;           
+    color: white;
+}
+.topic h1{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-weight: 480;
+     font-size: 46px;
+     color: white; 
+      
+}
+.typing {
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid white;
+  font-size: 28px;
+  animation: typing 4s steps(30, end) forwards, blink 0.8s infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+
+.container{
+    display: flex;
+    gap: 90px;
+    border: 1px solid white;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    justify-content: center;
+    background-color: aliceblue;
+    height: auto;
+    width: 50%;
+    border-radius: 40px;
+    padding: 35px;
+    margin-left: 335px;
+    position: absolute;
+    margin-top:310px;
+    z-index: 3; 
+}
+
+h3{
+    color: #af4949;
+    margin-bottom: 2px;
+}
+
+p{
+    color:rgba(0, 0, 0, 0.478);
+    margin-top: 2px;
+    margin-left: 9px;
+    font-size: 13px;  
+}
+.heroo h1{
+    font-size: 25px;
+    margin-left: 50px;
+    font-weight: 900;
+   
+}
+.rooms{
+    display: flex;
+    gap: 20px;
+    margin-top: 67px;
+
+}
+.rooms img{
+    width: 280px;
+    height: 230px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px -3px 5px;
+}
+.h3{
+    color: #af4949;
+   
+    margin-left: 110px;
+    margin-top: 7px;
+}
+.p{
+    color:rgba(0, 0, 0, 0.478);
+    padding-right: 80px;
+    display: flex;
+    margin-left: 25px;
+    font-size: 13px;
+    margin-top: -14px;
+   
+}
+.room1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 60px;
+    
+   
+}
+.room2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  
+   
+}
+.room3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   
+    
+}
+.room4{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+  
+} 
+.font h1{
+    font-size: 290px;
+    margin-left: 100px;
+    font-weight: 600;
+    color: #1e1d1c;
+} 
+.right img{
+    height: 30px;
+    width: 30px;
+    margin-top: 100px;
+    margin-right: 20px;
+}
+.font h2{
+    font-size: 250px;
+    margin-left: 550px;
+    font-weight: 600;
+    color: #1e1d1c;
+}
+.h1first{
+    display: flex;
+    gap: 20px;
+    height: 130px;
+    width: 130px;
+    margin-top: 70px;
+}
+.h2second h5{
+    font-size: 70px;
+    margin-bottom: 30px;
+   background-color: rgba(202, 19, 19, 0.918);
+   border-radius: 30px;
+   padding: 12px;
+   color: rgb(255, 255, 255);
+}
+.imagee img{
+    margin-top: 150px;
+    margin-left: -70px;
+    
+}
+.anotherimage img{
+    height: 320px;
+    width: 390px;
+    margin-top: 340px;
+    margin-left: -1210px;
+    border-radius: 20px;
+     box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px -3px 5px;
+}
+.arroww img{
+    margin-left: -800px;
+    height: 60px;
+    width: 60px;
+    margin-top: 460px;
+    border-radius: 40px;
+     box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px -3px 5px;
+}
+.anotherimage h3{
+    margin-left: -1034px;
+}
+.anotherimage p{
+     margin-left: -1230px;
+     margin-top: 10px;
+
+}
+
+
+
+
+
+
+
+
+

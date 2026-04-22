@@ -1,0 +1,157 @@
+/* hero */
+
+.placeHeroContainer h1{
+    font-family: "Sulphur Point", sans-serif;
+    font-size: 3.5rem;
+    color: rgb(62, 4, 4);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.placeHero{
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.topPickClass h1{
+    font-size: 2rem;
+    font-family: "Roboto", sans-serif;
+    color: rgb(51, 20, 20);
+    margin-bottom: 2rem;
+}
+
+.placeHero input{
+    width: 100%;
+    padding: 1rem;
+    border-radius: 3rem;
+    border: none;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    background-color: rgba(142, 142, 142, 0.126);
+}
+
+/* slider */
+
+.sliderMain{
+    position: relative;
+    width: 100%;
+    height: 660px;
+    overflow: hidden;
+    place-items: center;
+}
+
+
+.slide img{
+   width: 900px;
+   height: auto;
+   border-radius: 3rem;
+   object-fit: cover;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 320px;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.text{
+    position: absolute;
+    color: white;
+    top: 60%;
+    left: 30px;
+    padding: 1rem;
+    border-radius: 3rem;
+    background: rgba(0,0,0,0.4);
+}
+
+.text h2{
+    font-size: 6rem;
+}
+
+.text1{
+    position: absolute;
+    color: white;
+    top: 40%;
+    left: 30px;
+    padding: 1rem;
+    border-radius: 3rem;
+    background: rgba(0,0,0,0.4);
+}
+
+.text1 h2{
+    font-size: 6rem;
+}
+
+/* country menu */
+
+.countryHeader h1{
+    font-family: "Roboto", sans-serif;
+    color: rgb(200, 107, 107);
+}
+
+.countryHeader p{
+    color: rgb(249, 85, 85);
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* country options */
+
+.countryCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin-left: 3rem;
+  margin-right: 3rem;
+}
+
+.countryCard {
+  position: relative;
+  height: 200px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.countryCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.countryCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+.countryCard h2 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  z-index: 2;
+  font-size: 20px;
+}
+
+.countryCard:hover img {
+  transform: scale(1.1);
+}
+
+.countryCard:hover {
+  transform: translateY(-5px);
+}
